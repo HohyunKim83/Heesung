@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>희성폴리머(주) CEO 자산관리 전략 리포트</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap');
+        
+        body { 
+            font-family: 'Noto Sans KR', sans-serif; 
+            background-color: #f0f2f5; 
+            margin: 0;
+            padding: 0;
+        }
+
+        /* A4 가로 규격 (297mm x 210mm) */
+        .page {
+            width: 297mm;
+            height: 210mm;
+            padding: 15mm 20mm;
+            margin: 20px auto;
+            background: white;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            page-break-after: always;
+        }
+
+        @media print {
+            body { background: none; }
+            .page { margin: 0; box-shadow: none; }
+        }
+
+        .navy-bg { background-color: #00153c; }
+        .gold-text { color: #d4af37; }
+        .gold-bg { background-color: #d4af37; }
+        
+        .header-line { width: 60px; height: 5px; background-color: #d4af37; margin-bottom: 25px; }
+        .page-number { position: absolute; bottom: 15mm; left: 20mm; font-size: 13px; font-weight: 800; color: #00153c; }
+        .footer-tag { position: absolute; bottom: 15mm; right: 20mm; font-size: 11px; color: #00153c; opacity: 0.4; font-weight: 500; }
+
+        .img-wrapper {
+            width: 100%;
+            height: 100%;
+            border-radius: 1.5rem;
+            overflow: hidden;
+            background: linear-gradient(135deg, #e2e8f0 0%, #cbd5e1 100%);
+            position: relative;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .img-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .chart-fill { transition: width 1.5s cubic-bezier(0.4, 0, 0.2, 1); }
+        
+        /* 엠블럼 스타일 */
+        .emblem-box {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #d4af37 0%, #b8860b 100%);
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 8px 15px rgba(184, 134, 11, 0.3);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- PAGE 1: COVER -->
+    <div class="page navy-bg text-white justify-center items-center text-center">
+        <div class="absolute inset-0 opacity-20">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=1200" alt="[비즈니스 빌딩 배경]">
+        </div>
+        <div class="relative z-10">
+            <p class="gold-text tracking-[0.6em] font-bold mb-6 text-sm">STRATEGIC PARTNERSHIP REPORT</p>
+            <div class="header-line mx-auto"></div>
+            <h1 class="text-6xl font-black mb-10 leading-tight">
+                희성폴리머(주) <br>
+                <span class="gold-text italic">Succession & Wealth</span>
+            </h1>
+            <div class="w-32 h-1 bg-white/30 mb-10 mx-auto"></div>
+            <div class="text-2xl font-light opacity-90 mb-16 leading-relaxed">
+                조덕희 대표님의 위대한 기업가 정신이 <br> 시대를 넘어 전수될 수 있도록 디자인합니다.
+            </div>
+            <div class="bg-white/5 p-10 rounded-3xl border border-white/20 inline-block backdrop-blur-xl">
+                <p class="text-xs opacity-50 mb-3 uppercase tracking-widest">Confidential for</p>
+                <p class="text-4xl font-black gold-text">CEO 조덕희 대표님</p>
+            </div>
+        </div>
+        <div class="footer-tag text-white/40 uppercase tracking-widest">Samsung Life Corporate Consulting Group</div>
+        <div class="page-number text-white/50">01</div>
+    </div>
+
+    <!-- PAGE 2: ANALYSIS -->
+    <div class="page">
+        <div class="flex justify-between items-end mb-12">
+            <div>
+                <div class="header-line"></div>
+                <h2 class="text-4xl font-black text-navy-bg">01. 기업 현황 및 재무 분석</h2>
+                <p class="text-gray-500 mt-2 font-medium">희성폴리머(주) 2024 결산 지표 기준</p>
+            </div>
+            <div class="w-80 h-44 shadow-2xl rounded-3xl overflow-hidden border-4 border-gray-50">
+                <img src="https://images.unsplash.com/photo-1551288049-bbbda536339a?auto=format&fit=crop&q=80&w=600" alt="[금융 데이터 분석]">
+            </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-16 flex-grow">
+            <div class="space-y-10">
+                <div>
+                    <div class="flex justify-between mb-3 items-end">
+                        <span class="font-bold text-navy-bg text-xl">매출 성장세 (1,093억)</span>
+                        <span class="text-blue-600 font-black text-2xl">+7.5% ▲</span>
+                    </div>
+                    <div class="h-4 bg-gray-100 rounded-full overflow-hidden shadow-inner">
+                        <div class="chart-fill bg-gradient-to-r from-blue-500 to-blue-700 h-full" style="width: 75%;"></div>
+                    </div>
+                </div>
+                <div>
+                    <div class="flex justify-between mb-3 items-end">
+                        <span class="font-bold text-navy-bg text-xl">영업이익 수익성 (62.2억)</span>
+                        <span class="text-green-600 font-black text-2xl">+36.6% ▲</span>
+                    </div>
+                    <div class="h-4 bg-gray-100 rounded-full overflow-hidden shadow-inner">
+                        <div class="chart-fill bg-gradient-to-r from-green-500 to-green-700 h-full" style="width: 90%;"></div>
+                    </div>
+                </div>
+                <div class="bg-red-50 p-8 rounded-[2rem] border-l-[12px] border-red-500 shadow-lg relative overflow-hidden">
+                    <h4 class="text-red-800 font-black text-xl mb-3 flex items-center">
+                        <span class="mr-2 text-2xl">⚠️</span> 상속세 잠재 리스크 : 약 150억+
+                    </h4>
+                    <p class="text-gray-700 leading-relaxed font-medium">
+                        미처분이익잉여금 <span class="text-red-600 font-bold">319억 원</span> 보유 시, 가업 승계 과정에서 징벌적 수준의 상속세율이 적용됩니다. 지금이 전략적 출구 전략을 수립할 골든타임입니다.
+                    </p>
+                </div>
+            </div>
+            <div class="bg-slate-50 p-10 rounded-[2.5rem] border border-slate-200 relative shadow-inner">
+                <h3 class="text-2xl font-bold mb-8 text-navy-bg flex items-center">
+                    <span class="w-3 h-8 bg-gold-bg mr-4 rounded-full"></span>핵심 컨설팅 과제
+                </h3>
+                <ul class="space-y-6">
+                    <li class="flex items-start bg-white p-4 rounded-2xl shadow-sm border border-gray-100">
+                        <div class="w-8 h-8 gold-bg text-white rounded-xl flex items-center justify-center mr-4 mt-0.5 font-bold shadow-md">1</div>
+                        <div>
+                            <p class="font-bold text-navy-bg mb-1">법인세 최적화</p>
+                            <p class="text-xs text-gray-500">중소기업 세액감면 종료에 따른 선제적 조세 대응</p>
+                        </div>
+                    </li>
+                    <li class="flex items-start bg-white p-4 rounded-2xl shadow-sm border border-gray-100">
+                        <div class="w-8 h-8 gold-bg text-white rounded-xl flex items-center justify-center mr-4 mt-0.5 font-bold shadow-md">2</div>
+                        <div>
+                            <p class="font-bold text-navy-bg mb-1">CEO 개인 유동성 설계</p>
+                            <p class="text-xs text-gray-500">법인 자산의 개인화 및 상속 재원 현금 확보</p>
+                        </div>
+                    </li>
+                    <li class="flex items-start bg-white p-4 rounded-2xl shadow-sm border border-gray-100">
+                        <div class="w-8 h-8 gold-bg text-white rounded-xl flex items-center justify-center mr-4 mt-0.5 font-bold shadow-md">3</div>
+                        <div>
+                            <p class="font-bold text-navy-bg mb-1">정관 및 제도 정비</p>
+                            <p class="text-xs text-gray-500">퇴직금 부인 방지 및 유족 보상금 규정의 법적 효력 강화</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="page-number">02</div>
+    </div>
+
+    <!-- PAGE 3: SOLUTIONS -->
+    <div class="page">
+        <div class="header-line"></div>
+        <h2 class="text-4xl font-black text-navy-bg mb-14 text-center">02. 삼성생명 통합 자산 수성 솔루션 (S.O.P)</h2>
+
+        <div class="grid grid-cols-3 gap-10 flex-grow">
+            <div class="flex flex-col group">
+                <div class="img-wrapper h-56 mb-8">
+                    <img src="https://images.unsplash.com/photo-1521791136364-728a168b3be5?auto=format&fit=crop&q=80&w=600" alt="[전략적 파트너십]">
+                </div>
+                <h3 class="text-2xl font-black gold-text mb-4 uppercase tracking-tighter">Succession</h3>
+                <p class="font-bold mb-3 text-navy-bg text-lg">가업 승계 마스터 플랜</p>
+                <p class="text-sm text-gray-500 leading-relaxed">
+                    비상장주식 가치를 최적의 구간에서 관리하여 <span class="font-bold">가업상속공제</span> 요건을 완벽하게 충족시키는 경영권 방어 전략입니다.
+                </p>
+            </div>
+            <div class="flex flex-col px-4 border-x border-gray-100 group">
+                <div class="img-wrapper h-56 mb-8">
+                    <img src="https://images.unsplash.com/photo-1554224155-169746727638?auto=format&fit=crop&q=80&w=600" alt="[자산 운용]">
+                </div>
+                <h3 class="text-2xl font-black gold-text mb-4 uppercase tracking-tighter">Optimization</h3>
+                <p class="font-bold mb-3 text-navy-bg text-lg">법인 자산 효율화</p>
+                <p class="text-sm text-gray-500 leading-relaxed">
+                    미처분이익잉여금을 활용한 <span class="font-bold">자기주식 취득 및 차등배당</span>으로 대표님의 개인 자산을 합법적으로 극대화합니다.
+                </p>
+            </div>
+            <div class="flex flex-col group">
+                <div class="img-wrapper h-56 mb-8">
+                    <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&q=80&w=600" alt="[법률 검토]">
+                </div>
+                <h3 class="text-2xl font-black gold-text mb-4 uppercase tracking-tighter">Protection</h3>
+                <p class="font-bold mb-3 text-navy-bg text-lg">CEO 리스크 방어</p>
+                <p class="text-sm text-gray-500 leading-relaxed">
+                    <span class="font-bold">중대재해 예산 확보</span> 및 CEO 유족을 위한 긴급 자금 마련을 통해 기업과 가문의 연속성을 보장합니다.
+                </p>
+            </div>
+        </div>
+        <div class="page-number">03</div>
+    </div>
+
+    <!-- PAGE 4: CLOSING (얼굴 사진 제거 버전) -->
+    <div class="page navy-bg text-white overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=1200" alt="[세련된 오피스 배경]">
+        </div>
+        
+        <div class="flex flex-col h-full justify-between py-12 relative z-10">
+            <div class="text-center">
+                <h2 class="text-6xl font-black mb-8 italic">"Building <br> <span class="gold-text uppercase tracking-tighter">A Timeless Legacy</span>"</h2>
+                <p class="text-2xl font-light text-blue-200">희성폴리머(주)의 백년 기업을 향한 여정, 삼성생명이 함께합니다.</p>
+            </div>
+
+            <div class="grid grid-cols-3 gap-12 px-20">
+                <div class="bg-white/10 border border-white/20 p-10 rounded-[2.5rem] text-center backdrop-blur-xl shadow-2xl">
+                    <div class="text-5xl mb-6">🏛️</div>
+                    <p class="font-bold text-lg gold-text mb-2">Heritage</p>
+                    <p class="text-xs opacity-70">가업승계 전문 연구소</p>
+                </div>
+                <div class="bg-white/10 border border-white/20 p-10 rounded-[2.5rem] text-center backdrop-blur-xl shadow-2xl">
+                    <div class="text-5xl mb-6">⚖️</div>
+                    <p class="font-bold text-lg gold-text mb-2">Legal/Tax</p>
+                    <p class="text-xs opacity-70">국내 최정상급 세무법인 협업</p>
+                </div>
+                <div class="bg-white/10 border border-white/20 p-10 rounded-[2.5rem] text-center backdrop-blur-xl shadow-2xl">
+                    <div class="text-5xl mb-6">💎</div>
+                    <p class="font-bold text-lg gold-text mb-2">VIP Concierge</p>
+                    <p class="text-xs opacity-70">상위 0.1% 전담 케어</p>
+                </div>
+            </div>
+
+            <div class="bg-white text-navy-bg p-10 rounded-[3rem] flex justify-between items-center mx-10 shadow-[0_20px_50px_rgba(0,0,0,0.3)] border-b-8 border-gold-bg">
+                <div class="flex items-center">
+                    <!-- 얼굴 사진 대신 신뢰감을 주는 엠블럼 배치 -->
+                    <div class="emblem-box mr-8">
+                        <svg class="w-12 h-12 text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3zM3.31 9.397L5 10.12v4.102a8.969 8.969 0 00-1.05-.174 1 1 0 01-.89-.89 11.115 11.115 0 01.25-3.762zM9.3 16.573A9.026 9.026 0 007 14.935v-3.957l1.818.78a3 3 0 002.364 0l5.508-2.361a11.026 11.026 0 01.25 3.762 1 1 0 01-.89.89 8.968 8.968 0 00-5.35 2.524 1 1 0 01-1.4 0z"></path>
+                        </svg>
+                    </div>
+                    <div class="text-left">
+                        <p class="text-xs font-black text-gray-400 mb-2 tracking-[0.2em] uppercase">Private Corporate Partner</p>
+                        <p class="text-4xl font-black mb-1 text-navy-bg">김호현 <span class="text-xl font-medium text-gray-500">GFC / 법인 컨설턴트</span></p>
+                        <p class="text-2xl font-black text-blue-900 tracking-tight">010-7146-3625</p>
+                    </div>
+                </div>
+                <div class="text-right">
+                    <p class="text-sm text-gray-400 mb-4 font-bold italic">"대표님의 가업을 지키는 든든한 파트너"</p>
+                    <div class="gold-bg text-navy-bg px-10 py-5 rounded-2xl font-black text-xl hover:bg-yellow-500 transition-all shadow-xl flex items-center gap-3">
+                        무료 정밀 진단 신청 
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M13 7l5 5m0 0l-5 5m5-5H6"></path></svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="page-number text-white/50">04</div>
+    </div>
+
+    <script>
+        document.querySelectorAll('img').forEach(img => {
+            img.onerror = function() {
+                this.parentElement.style.background = 'linear-gradient(135deg, #1e293b 0%, #000000 100%)';
+                this.parentElement.innerHTML += '<div class="absolute inset-0 flex items-center justify-center text-white/20 font-black text-4xl italic">SAMSUNG</div>';
+                this.style.display = 'none';
+            };
+        });
+    </script>
+</body>
+</html>
